@@ -1,0 +1,15 @@
+{
+  "name": "fastify-docker-hello-world",
+  "version": "1.0.0",
+  "description": "A simple Fastify Hello World app in Docker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "fastify": "^4.28.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
